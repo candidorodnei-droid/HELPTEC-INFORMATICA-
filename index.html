@@ -912,9 +912,9 @@
       }
 
       .mobile-quickbar a {
-        background: rgba(0, 102, 204, 0.08);
-        border: 1px solid rgba(0, 102, 204, 0.3);
-        color: var(--primary);
+        background: var(--primary);
+        border: 1px solid var(--primary);
+        color: #ffffff;
         font-size: 0.88rem;
         font-weight: 700;
         padding: 7px 14px;
@@ -922,11 +922,6 @@
         white-space: nowrap;
       }
 
-      .mobile-quickbar a.quick-cta {
-        background: var(--primary);
-        border-color: var(--primary);
-        color: #ffffff;
-      }
 
       .hero {
         padding-top: 205px;
@@ -955,14 +950,14 @@
           <li><a href="#planos">Planos</a></li>
           <li><a href="DuvidasFrequentes.html">Dúvidas</a></li>
           <li><a href="suporte.html">Suporte</a></li>
-          <li><a href="#contato" id="openContactModal">Contato</a></li>
+          <li><a href="#contato" id="openContactModal" class="open-contact-modal">Contato</a></li>
         </ul>
       </nav>
     </div>
       <div class="mobile-quickbar">
         <a href="DuvidasFrequentes.html">Dúvidas</a>
         <a href="suporte.html">Suporte</a>
-        <a href="#contato" class="quick-cta">Contato</a>
+        <a href="#contato" class="quick-cta open-contact-modal">Contato</a>
       </div>
   </header>
 
@@ -1380,16 +1375,25 @@
     });
 
     // Modal de Contato por E-mail
-    const openContactModal = document.getElementById('openContactModal');
     const contactModal = document.getElementById('contactModal');
+    const openContactModal = document.getElementById('openContactModal');
     const closeContactModal = document.getElementById('closeContactModal');
     const emailContactForm = document.getElementById('emailContactForm');
     const copyEmailBtn = document.getElementById('copyEmailBtn');
 
-    openContactModal.addEventListener('click', (e) => {
-      e.preventDefault();
-      contactModal.classList.add('active');
+    document.querySelectorAll('.open-contact-modal').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        contactModal.classList.add('active');
+      });
     });
+
+    // Abrir o formulário quando chegar de outra página com #formulario
+    // ou com ?abrir=contato no endereço
+    if (window.location.hash === '#formulario' ||
+        new URLSearchParams(window.location.search).get('abrir') === 'contato') {
+      contactModal.classList.add('active');
+    }
 
     closeContactModal.addEventListener('click', () => {
       contactModal.classList.remove('active');
