@@ -167,6 +167,30 @@
       color: var(--primary);
     }
 
+    nav ul li a.nav-highlight {
+      background: rgba(0, 102, 204, 0.1);
+      border: 1px solid rgba(0, 102, 204, 0.35);
+      color: var(--primary);
+      padding: 7px 13px;
+      border-radius: 50px;
+    }
+
+    nav ul li a.nav-highlight:hover {
+      background: rgba(0, 102, 204, 0.18);
+    }
+
+    nav ul li a.nav-cta {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 8px 15px;
+      border-radius: 50px;
+    }
+
+    nav ul li a.nav-cta:hover {
+      background: #004c99;
+      color: #ffffff;
+    }
+
     .menu-toggle {
       display: none;
       font-size: 1.75rem;
@@ -892,6 +916,41 @@
         grid-template-columns: 1fr;
       }
     }
+
+    /* ================= BARRA RÁPIDA MOBILE ================= */
+    .mobile-quickbar {
+      display: none;
+    }
+
+    @media (max-width: 1024px) {
+      .mobile-quickbar {
+        display: flex;
+        gap: 8px;
+        justify-content: center;
+        padding: 2px 12px 12px;
+      }
+
+      .mobile-quickbar a {
+        background: rgba(0, 102, 204, 0.08);
+        border: 1px solid rgba(0, 102, 204, 0.3);
+        color: var(--primary);
+        font-size: 0.88rem;
+        font-weight: 700;
+        padding: 7px 14px;
+        border-radius: 50px;
+        white-space: nowrap;
+      }
+
+      .mobile-quickbar a.quick-cta {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #ffffff;
+      }
+
+      .hero {
+        padding-top: 205px;
+      }
+    }
   </style>
 </head>
 
@@ -913,12 +972,17 @@
           <li><a href="#sobre">Sobre</a></li>
           <li><a href="#espaco">Espaço</a></li>
           <li><a href="#planos">Planos</a></li>
-          <li><a href="DuvidasFrequentes.html">Dúvidas</a></li>
-          <li><a href="suporte.html">Suporte</a></li>
-          <li><a href="#contato" id="openContactModal">Contato</a></li>
+          <li><a href="DuvidasFrequentes.html" class="nav-highlight">Dúvidas</a></li>
+          <li><a href="suporte.html" class="nav-highlight">Suporte</a></li>
+          <li><a href="#contato" id="openContactModal" class="nav-cta">Contato</a></li>
         </ul>
       </nav>
     </div>
+      <div class="mobile-quickbar">
+        <a href="DuvidasFrequentes.html">Dúvidas</a>
+        <a href="suporte.html">Suporte</a>
+        <a href="#contato" class="quick-cta">Contato</a>
+      </div>
   </header>
 
   <!-- HERO -->

@@ -82,6 +82,34 @@
         background: var(--azul-escuro);
         color: #FFFFFF;
       }
+      /* Itens destacados do menu */
+      .site-menu a.menu-pill-claro {
+        background: var(--azul-claro-bg);
+        border: 1px solid var(--azul);
+        border-radius: 999px;
+        padding: 7px 16px;
+        color: var(--azul-escuro);
+      }
+      .site-menu a.menu-pill-claro:hover {
+        background: var(--azul-claro-borda);
+        color: var(--azul-escuro);
+      }
+      @media (prefers-color-scheme: dark) {
+        .site-menu a.menu-pill-claro { color: #DCEBFC; }
+        .site-menu a.menu-pill-claro:hover { color: #DCEBFC; }
+      }
+      .site-menu a.menu-pill-forte {
+        background: var(--azul-escuro);
+        border: 1px solid var(--azul-escuro);
+        border-radius: 999px;
+        padding: 7px 16px;
+        color: #FFFFFF;
+      }
+      .site-menu a.menu-pill-forte:hover {
+        background: var(--azul);
+        border-color: var(--azul);
+        color: #FFFFFF;
+      }
       .site-menu a:focus-visible {
         outline: 3px solid var(--azul);
         outline-offset: 2px;
@@ -111,6 +139,45 @@
       }
       .menu-toggle svg { display: block; }
 
+      /* ===== Barra rápida (só no celular/tablet) ===== */
+      .barra-rapida { display: none; }
+      .site-menu .barra-rapida a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 8px 20px;
+        border-radius: 999px;
+        font-size: 0.95rem;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .site-menu .barra-rapida a.barra-pill-claro,
+      .site-menu .barra-rapida a.barra-pill-claro[aria-current="page"] {
+        background: var(--azul-claro-bg);
+        border: 1px solid var(--azul);
+        color: var(--azul-escuro);
+      }
+      .site-menu .barra-rapida a.barra-pill-claro:hover {
+        background: var(--azul-claro-borda);
+        color: var(--azul-escuro);
+      }
+      .site-menu .barra-rapida a.barra-pill-forte {
+        background: var(--azul-escuro);
+        border: 1px solid var(--azul-escuro);
+        color: #FFFFFF;
+      }
+      .site-menu .barra-rapida a.barra-pill-forte:hover {
+        background: var(--azul);
+        border-color: var(--azul);
+        color: #FFFFFF;
+      }
+      @media (prefers-color-scheme: dark) {
+        .site-menu .barra-rapida a.barra-pill-claro,
+        .site-menu .barra-rapida a.barra-pill-claro[aria-current="page"] { color: #DCEBFC; }
+        .site-menu .barra-rapida a.barra-pill-claro:hover { color: #DCEBFC; }
+      }
+
       /* Em telas de até 1024px (tablet e notebook pequeno), o menu vira o botão ☰ */
       @media (max-width: 1024px) {
         .site-menu {
@@ -134,6 +201,23 @@
           display: block;
           padding: 10px 12px;
         }
+        /* Barra rápida sempre visível, logo abaixo da linha da logo/☰,
+           dentro do cabeçalho (em fluxo: empurra o conteúdo, nada fica escondido) */
+        .barra-rapida {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          padding: 2px 12px 14px;
+        }
+        .site-menu .barra-rapida a {
+          display: inline-flex;
+          padding: 8px 20px;
+        }
+        /* Espaço no topo ajustado pro cabeçalho maior no celular */
+        .faq { padding-top: 48px; }
+        #duvidas { scroll-margin-top: 12px; }
       }
 
       /* ===== Seção Dúvidas Frequentes ===== */
@@ -338,15 +422,20 @@
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
+      <div class="barra-rapida" aria-label="Atalhos rápidos">
+        <a href="#duvidas" class="barra-pill-claro" aria-current="page">Dúvidas</a>
+        <a href="https://www.helptecinformatica.com.br/suporte.html" class="barra-pill-claro">Suporte</a>
+        <a href="https://www.helptecinformatica.com.br/#contato" class="barra-pill-forte">Contato</a>
+      </div>
       <ul id="navMenu">
         <li><a href="https://www.helptecinformatica.com.br/#inicio">Início</a></li>
         <li><a href="https://www.helptecinformatica.com.br/#servicos">Serviços</a></li>
         <li><a href="https://www.helptecinformatica.com.br/#sobre">Sobre</a></li>
         <li><a href="https://www.helptecinformatica.com.br/#espaco">Espaço</a></li>
         <li><a href="https://www.helptecinformatica.com.br/#planos">Planos</a></li>
-        <li><a href="#duvidas" aria-current="page">Dúvidas</a></li>
-        <li><a href="https://www.helptecinformatica.com.br/suporte.html">Suporte</a></li>
-        <li><a href="https://www.helptecinformatica.com.br/#contato">Contato</a></li>
+        <li><a href="#duvidas" class="menu-pill-claro" aria-current="page">Dúvidas</a></li>
+        <li><a href="https://www.helptecinformatica.com.br/suporte.html" class="menu-pill-claro">Suporte</a></li>
+        <li><a href="https://www.helptecinformatica.com.br/#contato" class="menu-pill-forte">Contato</a></li>
       </ul>
     </nav>
 
