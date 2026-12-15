@@ -393,66 +393,73 @@
       color: #475569;
     }
 
-    /* Quantidade de equipamentos */
-    .qty-control {
-      display: none;
+    /* Blocos por equipamento */
+    .equipment-block {
+      background: #ffffff;
+      border: 2px solid #dbe7f5;
+      border-radius: 18px;
+      padding: 28px 26px 30px;
+      margin-bottom: 28px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+    }
+
+    .equipment-header {
+      display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      margin-top: 18px;
-      padding-top: 16px;
-      border-top: 1px solid #e2e8f0;
+      gap: 14px;
+      margin-bottom: 8px;
     }
 
-    .service-card.selected .qty-control {
-      display: flex;
-    }
-
-    .qty-label {
-      font-size: 0.9rem;
-      font-weight: 700;
+    .equipment-title {
+      font-size: 1.45rem;
+      font-weight: 800;
       color: #0f172a;
     }
 
-    .qty-buttons {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .qty-btn {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 2px solid var(--primary);
+    .equipment-remove {
       background: #ffffff;
-      color: var(--primary);
-      font-size: 1.3rem;
-      font-weight: 800;
-      line-height: 1;
-      cursor: pointer;
+      border: 2px solid #cbd5e1;
+      color: #475569;
       font-family: inherit;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 50px;
+      cursor: pointer;
+      white-space: nowrap;
     }
 
-    .qty-btn:hover:not(:disabled) {
-      background: var(--primary);
-      color: #ffffff;
+    .equipment-remove:hover {
+      border-color: #dc2626;
+      color: #dc2626;
     }
 
-    .qty-btn:disabled {
-      opacity: 0.35;
-      cursor: default;
+    .equipment-block .group-title {
+      margin-top: 26px;
     }
 
-    .qty-value {
-      font-size: 1.1rem;
-      font-weight: 800;
-      color: #0f172a;
-      min-width: 28px;
+    .add-equipment-wrap {
       text-align: center;
+      margin: 6px 0 10px;
+    }
+
+    .btn-add-equipment {
+      background: #ffffff;
+      border: 2px dashed var(--primary);
+      color: var(--primary);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 800;
+      padding: 16px 30px;
+      border-radius: 12px;
+      cursor: pointer;
+      width: 100%;
+      max-width: 520px;
+    }
+
+    .btn-add-equipment:hover {
+      background: rgba(0, 102, 204, 0.07);
     }
 
     /* ================= COMO FUNCIONA ================= */
@@ -869,7 +876,7 @@
       <h1>Catálogo de <span>Serviços</span></h1>
       <p class="slogan">Cuidado e qualidade é aqui</p>
       <p>
-        Selecione os serviços que você precisa, informe a quantidade de equipamentos
+        Selecione os serviços de cada equipamento, adicione outro equipamento se precisar
         e solicite seu orçamento pelo WhatsApp. Atendimento com horário agendado,
         na loja ou remoto, e orçamento aprovado antes do serviço, sem surpresa.
       </p>
@@ -882,211 +889,156 @@
 
       <div class="section-header">
         <h2>Escolha os serviços</h2>
-        <p>Toque em um serviço para selecionar. Depois, toque em “Solicitar Orçamento” para enviar sua lista pelo WhatsApp.</p>
+        <p>Selecione os serviços de cada equipamento. Se tiver mais de um equipamento, toque em “Adicionar outro equipamento”. Depois, toque em “Solicitar Orçamento” para enviar pelo WhatsApp.</p>
       </div>
 
-      <h3 class="group-title">Formatação</h3>
-      <p class="group-subtitle">Escolha o plano ideal para o seu equipamento.</p>
+      <div id="equipmentList"></div>
 
-      <div class="services-grid">
-
-        <article class="service-card" data-service="Formatação Básica" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">💻</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Formatação Básica</h3>
-          <ul>
-            <li>Sistema Operacional Windows ou Linux</li>
-            <li>Drivers atualizados</li>
-            <li class="not-included">Backup não incluso</li>
-          </ul>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card" data-service="Formatação Essencial" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">⚙️</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Formatação Essencial</h3>
-          <ul>
-            <li>Sistema Operacional Windows ou Linux</li>
-            <li>Drivers atualizados</li>
-            <li>Pacote Office</li>
-            <li>Backup até 100 GB</li>
-          </ul>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card" data-service="Formatação Premium" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">🚀</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Formatação Premium</h3>
-          <ul>
-            <li>Sistema Operacional Windows ou Linux</li>
-            <li>Drivers atualizados</li>
-            <li>Pacote Office</li>
-            <li>Backup até 200 GB</li>
-            <li>Limpeza interna</li>
-          </ul>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
-            </div>
-          </div>
-        </article>
-
+      <div class="add-equipment-wrap">
+        <button type="button" class="btn-add-equipment" id="addEquipmentBtn">+ Adicionar outro equipamento</button>
       </div>
 
-      <h3 class="group-title">Outros serviços</h3>
-      <p class="group-subtitle">Você pode selecionar mais de um serviço.</p>
+      <h3 class="group-title">Para empresas</h3>
+      <p class="group-subtitle">Atendimento pensado para a rotina da sua empresa.</p>
 
       <div class="services-grid">
-
-        <article class="service-card" data-service="Troca e instalação de peças" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">🔧</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Troca e instalação de peças</h3>
-          <ul>
-            <li>SSD (upgrade de HD para SSD)</li>
-            <li>Teclado de notebook</li>
-            <li>Tela de notebook</li>
-            <li>Memória RAM</li>
-            <li>Outras peças</li>
-          </ul>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+          <article class="service-card" data-service="Suporte de TI para empresas" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">🏢</div>
+              <span class="selected-tag">Selecionado</span>
             </div>
-          </div>
-        </article>
-
-        <article class="service-card" data-service="Manutenção preventiva e corretiva" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">🛠️</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Manutenção preventiva e corretiva</h3>
-          <p>Cuidado completo com o seu computador ou notebook para evitar problemas e corrigir falhas, com diagnóstico transparente.</p>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card" data-service="Acesso remoto" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">🖥️</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Acesso remoto</h3>
-          <ul>
-            <li>Instalação de programas</li>
-            <li>Otimização</li>
-            <li>Consultoria</li>
-          </ul>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card" data-service="Roteadores Wi-Fi" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">📶</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Roteadores Wi-Fi</h3>
-          <ul>
-            <li>Troca de senha</li>
-            <li>Troca de nome da rede</li>
-            <li>Instalação de repetidor</li>
-          </ul>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card" data-service="Laudo técnico" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">📋</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Laudo técnico</h3>
-          <ul>
-            <li>Saúde do HD/SSD</li>
-            <li>Relatório do sistema</li>
-            <li>Avaliação para upgrades</li>
-          </ul>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="service-card" data-service="Suporte de TI para empresas" tabindex="0" role="button" aria-pressed="false">
-          <div class="service-top">
-            <div class="service-icon">🏢</div>
-            <span class="selected-tag">Selecionado</span>
-          </div>
-          <h3>Suporte de TI para empresas</h3>
-          <p>Suporte técnico para a sua empresa não parar: manutenção, configuração e acompanhamento dos equipamentos.</p>
-          <div class="qty-control">
-            <span class="qty-label">Equipamentos</span>
-            <div class="qty-buttons">
-              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
-            </div>
-          </div>
-        </article>
-
+            <h3>Suporte de TI para empresas</h3>
+            <p>Suporte técnico para a sua empresa não parar: manutenção, configuração e acompanhamento dos equipamentos.</p>
+          </article>
       </div>
 
     </div>
   </section>
+
+  <!-- Modelo de bloco de equipamento (clonado pelo script) -->
+  <template id="equipmentTemplate">
+    <div class="equipment-block">
+      <div class="equipment-header">
+        <h3 class="equipment-title">Equipamento 1</h3>
+        <button type="button" class="equipment-remove">Remover equipamento</button>
+      </div>
+
+      <h4 class="group-title">Formatação</h4>
+      <p class="group-subtitle">Escolha o plano ideal para este equipamento.</p>
+
+      <div class="services-grid">
+          <article class="service-card" data-service="Formatação Básica" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">💻</div>
+              <span class="selected-tag">Selecionado</span>
+            </div>
+            <h3>Formatação Básica</h3>
+            <ul>
+              <li>Sistema Operacional Windows ou Linux</li>
+              <li>Drivers atualizados</li>
+              <li class="not-included">Backup não incluso</li>
+            </ul>
+          </article>
+
+          <article class="service-card" data-service="Formatação Essencial" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">⚙️</div>
+              <span class="selected-tag">Selecionado</span>
+            </div>
+            <h3>Formatação Essencial</h3>
+            <ul>
+              <li>Sistema Operacional Windows ou Linux</li>
+              <li>Drivers atualizados</li>
+              <li>Pacote Office</li>
+              <li>Backup até 100 GB</li>
+            </ul>
+          </article>
+
+          <article class="service-card" data-service="Formatação Premium" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">🚀</div>
+              <span class="selected-tag">Selecionado</span>
+            </div>
+            <h3>Formatação Premium</h3>
+            <ul>
+              <li>Sistema Operacional Windows ou Linux</li>
+              <li>Drivers atualizados</li>
+              <li>Pacote Office</li>
+              <li>Backup até 200 GB</li>
+              <li>Limpeza interna</li>
+            </ul>
+          </article>
+      </div>
+
+      <h4 class="group-title">Outros serviços</h4>
+      <p class="group-subtitle">Você pode selecionar mais de um serviço para este equipamento.</p>
+
+      <div class="services-grid">
+          <article class="service-card" data-service="Troca e instalação de peças" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">🔧</div>
+              <span class="selected-tag">Selecionado</span>
+            </div>
+            <h3>Troca e instalação de peças</h3>
+            <ul>
+              <li>SSD (upgrade de HD para SSD)</li>
+              <li>Teclado de notebook</li>
+              <li>Tela de notebook</li>
+              <li>Memória RAM</li>
+              <li>Outras peças</li>
+            </ul>
+          </article>
+
+          <article class="service-card" data-service="Manutenção preventiva e corretiva" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">🛠️</div>
+              <span class="selected-tag">Selecionado</span>
+            </div>
+            <h3>Manutenção preventiva e corretiva</h3>
+            <p>Cuidado completo com o seu computador ou notebook para evitar problemas e corrigir falhas, com diagnóstico transparente.</p>
+          </article>
+
+          <article class="service-card" data-service="Acesso remoto" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">🖥️</div>
+              <span class="selected-tag">Selecionado</span>
+            </div>
+            <h3>Acesso remoto</h3>
+            <ul>
+              <li>Instalação de programas</li>
+              <li>Otimização</li>
+              <li>Consultoria</li>
+            </ul>
+          </article>
+
+          <article class="service-card" data-service="Roteadores Wi-Fi" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">📶</div>
+              <span class="selected-tag">Selecionado</span>
+            </div>
+            <h3>Roteadores Wi-Fi</h3>
+            <ul>
+              <li>Troca de senha</li>
+              <li>Troca de nome da rede</li>
+              <li>Instalação de repetidor</li>
+            </ul>
+          </article>
+
+          <article class="service-card" data-service="Laudo técnico" tabindex="0" role="button" aria-pressed="false">
+            <div class="service-top">
+              <div class="service-icon">📋</div>
+              <span class="selected-tag">Selecionado</span>
+            </div>
+            <h3>Laudo técnico</h3>
+            <ul>
+              <li>Saúde do HD/SSD</li>
+              <li>Relatório do sistema</li>
+              <li>Avaliação para upgrades</li>
+            </ul>
+          </article>
+      </div>
+    </div>
+  </template>
 
   <!-- COMO FUNCIONA -->
   <section class="section-dark">
@@ -1249,6 +1201,34 @@
 
   <!-- SCRIPTS -->
   <script>
+    // ===== Catálogo: mensagem de orçamento (somente serviços, sem valores) =====
+    const WHATSAPP_NUMBER = '5535992068731';
+
+    // equipments: array de arrays de nomes de serviços selecionados por equipamento
+    // suporteEmpresas: boolean
+    function buildQuoteMessage(equipments, suporteEmpresas) {
+      const filled = equipments.filter(services => services.length > 0);
+
+      if (filled.length === 0 && !suporteEmpresas) {
+        return 'Olá! Gostaria de solicitar um orçamento na Helptec Informática.';
+      }
+
+      let message = 'Olá! Gostaria de solicitar um orçamento na Helptec Informática.';
+
+      filled.forEach((services, index) => {
+        const lines = services.map(name => '• ' + name);
+        message += '\n\nEquipamento ' + (index + 1) + ':\n' + lines.join('\n');
+      });
+
+      if (suporteEmpresas) {
+        message += '\n\n• Suporte de TI para empresas';
+      }
+
+      message += '\n\nAguardo o orçamento e as orientações para agendar. Obrigado!';
+      return message;
+    }
+  </script>
+  <script>
     // Menu mobile
     const menuToggle = document.getElementById('menuToggle');
     const navMenu = document.getElementById('navMenu');
@@ -1321,102 +1301,103 @@
       });
     });
 
-    // ===== Catálogo: seleção de serviços e quantidade =====
-    const WHATSAPP_NUMBER = '5535992068731';
-    const cards = Array.from(document.querySelectorAll('.service-card'));
+    // ===== Catálogo: blocos por equipamento e botão de orçamento =====
+    const equipmentList = document.getElementById('equipmentList');
+    const equipmentTemplate = document.getElementById('equipmentTemplate');
+    const addEquipmentBtn = document.getElementById('addEquipmentBtn');
     const quoteSummary = document.getElementById('quoteSummary');
     const quoteButton = document.getElementById('quoteButton');
+    const suporteCard = document.querySelector('[data-service="Suporte de TI para empresas"]');
 
-    function getQty(card) {
-      return parseInt(card.querySelector('.qty-value').textContent, 10) || 1;
+    function equipmentBlocks() {
+      return Array.from(equipmentList.querySelectorAll('.equipment-block'));
     }
 
-    function setQty(card, qty) {
-      const value = Math.max(1, qty);
-      card.querySelector('.qty-value').textContent = value;
-      card.querySelector('.qty-minus').disabled = value <= 1;
+    function selectedServicesIn(block) {
+      return Array.from(block.querySelectorAll('.service-card.selected'))
+        .map(card => card.dataset.service);
+    }
+
+    function renumberEquipments() {
+      const blocks = equipmentBlocks();
+      blocks.forEach((block, index) => {
+        block.querySelector('.equipment-title').textContent = 'Equipamento ' + (index + 1);
+        block.querySelector('.equipment-remove').style.display = blocks.length > 1 ? '' : 'none';
+      });
     }
 
     function updateQuote() {
-      const selected = cards.filter(card => card.classList.contains('selected'));
-      const totalEquipments = selected.reduce((sum, card) => sum + getQty(card), 0);
+      const equipments = equipmentBlocks().map(selectedServicesIn);
+      const suporte = suporteCard.classList.contains('selected');
+      const filledCount = equipments.filter(services => services.length > 0).length;
+      const serviceCount = equipments.reduce((sum, services) => sum + services.length, 0) + (suporte ? 1 : 0);
 
-      if (selected.length === 0) {
+      if (serviceCount === 0) {
         quoteSummary.innerHTML = 'Nenhum serviço selecionado' +
           '<small>Selecione os serviços acima para solicitar o orçamento.</small>';
-        quoteButton.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
-          encodeURIComponent('Olá! Gostaria de solicitar um orçamento na Helptec Informática.');
-        return;
+      } else {
+        const parts = [];
+        if (filledCount > 0) {
+          parts.push(filledCount === 1 ? '1 equipamento' : filledCount + ' equipamentos');
+        }
+        parts.push(serviceCount === 1 ? '1 serviço selecionado' : serviceCount + ' serviços selecionados');
+        quoteSummary.innerHTML = parts.join(' · ') +
+          '<small>Toque em Solicitar Orçamento para enviar pelo WhatsApp.</small>';
       }
 
-      const servicesLabel = selected.length === 1 ? '1 serviço selecionado' : selected.length + ' serviços selecionados';
-      const equipmentsLabel = totalEquipments === 1 ? '1 equipamento' : totalEquipments + ' equipamentos';
-      quoteSummary.innerHTML = servicesLabel + ' · ' + equipmentsLabel +
-        '<small>Toque em Solicitar Orçamento para enviar pelo WhatsApp.</small>';
-
-      const lines = selected.map(card => {
-        const qty = getQty(card);
-        const qtyLabel = qty === 1 ? '1 equipamento' : qty + ' equipamentos';
-        return '• ' + card.dataset.service + ' — ' + qtyLabel;
-      });
-
-      const message = 'Olá! Gostaria de solicitar um orçamento na Helptec Informática.\n\n' +
-        'Serviços selecionados no catálogo:\n' +
-        lines.join('\n') +
-        '\n\nAguardo o orçamento e as orientações para agendar. Obrigado!';
-
-      quoteButton.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
+      quoteButton.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
+        encodeURIComponent(buildQuoteMessage(equipments, suporte));
     }
 
-    function toggleCard(card) {
-      const willSelect = !card.classList.contains('selected');
-
-      // Formatação: somente um plano selecionado por vez
-      if (willSelect && card.dataset.group) {
-        cards
-          .filter(other => other !== card && other.dataset.group === card.dataset.group)
-          .forEach(other => {
-            other.classList.remove('selected');
-            other.setAttribute('aria-pressed', 'false');
-            setQty(other, 1);
-          });
+    function bindCard(card, scope) {
+      function toggle() {
+        const willSelect = !card.classList.contains('selected');
+        // Formatação: somente um plano por equipamento
+        if (willSelect && card.dataset.group && scope) {
+          scope.querySelectorAll('.service-card[data-group="' + card.dataset.group + '"]')
+            .forEach(other => {
+              if (other !== card) {
+                other.classList.remove('selected');
+                other.setAttribute('aria-pressed', 'false');
+              }
+            });
+        }
+        card.classList.toggle('selected', willSelect);
+        card.setAttribute('aria-pressed', willSelect ? 'true' : 'false');
+        updateQuote();
       }
-
-      card.classList.toggle('selected', willSelect);
-      card.setAttribute('aria-pressed', willSelect ? 'true' : 'false');
-      if (!willSelect) {
-        setQty(card, 1);
-      }
-      updateQuote();
-    }
-
-    cards.forEach(card => {
-      card.addEventListener('click', (e) => {
-        if (e.target.closest('.qty-btn')) return;
-        toggleCard(card);
-      });
-
+      card.addEventListener('click', toggle);
       card.addEventListener('keydown', (e) => {
-        if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('.qty-btn')) {
+        if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          toggleCard(card);
+          toggle();
         }
       });
+    }
 
-      card.querySelector('.qty-plus').addEventListener('click', (e) => {
-        e.stopPropagation();
-        setQty(card, getQty(card) + 1);
-        updateQuote();
+    function addEquipment() {
+      const block = equipmentTemplate.content.firstElementChild.cloneNode(true);
+      equipmentList.appendChild(block);
+      block.querySelectorAll('.service-card').forEach(card => bindCard(card, block));
+      block.querySelector('.equipment-remove').addEventListener('click', () => {
+        if (equipmentBlocks().length > 1) {
+          block.remove();
+          renumberEquipments();
+          updateQuote();
+        }
       });
+      renumberEquipments();
+      updateQuote();
+      return block;
+    }
 
-      card.querySelector('.qty-minus').addEventListener('click', (e) => {
-        e.stopPropagation();
-        setQty(card, getQty(card) - 1);
-        updateQuote();
-      });
+    addEquipmentBtn.addEventListener('click', () => {
+      const block = addEquipment();
+      block.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
-    updateQuote();
+    bindCard(suporteCard, null);
+    addEquipment();
   </script>
 
   <!-- Cloudflare Web Analytics -->
