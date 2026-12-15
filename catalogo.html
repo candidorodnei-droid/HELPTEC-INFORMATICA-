@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Catálogo de Serviços | Helptec Informática - Três Corações - MG</title>
+
+  <meta name="description" content="Catálogo de serviços da Helptec Informática em Três Corações - MG: formatação, troca e instalação de peças, manutenção, acesso remoto, roteadores Wi-Fi, laudo técnico e suporte de TI para empresas. Selecione os serviços e solicite seu orçamento pelo WhatsApp." />
+
+  <meta name="keywords" content="Helptec Informática, catálogo de serviços, formatação, assistência técnica, manutenção de computadores, manutenção de notebooks, Três Corações MG" />
+
+  <meta name="author" content="Cândido Rodnei Alem - Helptec Informática" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#040d1a" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Catálogo de Serviços | Helptec Informática" />
+  <meta property="og:description" content="Selecione os serviços que você precisa e solicite seu orçamento pelo WhatsApp. Cuidado e qualidade é aqui." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.helptecinformatica.com.br/catalogo.html" />
+  <meta property="og:site_name" content="Helptec Informática" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://www.helptecinformatica.com.br/logo-header.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #040d1a;
+      --bg-card: #0a192f;
+      --bg-light: #f4f7fb;
+      --primary: #0066cc;
+      --accent: #00c3ff;
+      --whatsapp: #25d366;
+      --whatsapp-hover: #1ebe5d;
+      --text-light: #ffffff;
+      --text-muted: #94a3b8;
+      --text-dark: #0f172a;
+      --border-glass: rgba(0, 195, 255, 0.2);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    /* ================= HEADER BRANCO (igual ao site) ================= */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #ffffff;
+      border-bottom: 2px solid #e2e8f0;
+      box-shadow: 0 4px 18px rgba(4, 13, 26, 0.14);
+      z-index: 1000;
+      padding: 10px 0;
+    }
+
+    .nav-wrapper {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      min-height: 92px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+      background: transparent;
+    }
+
+    .brand-logo {
+      height: 88px;
+      width: auto;
+      max-width: 500px;
+      object-fit: contain;
+      display: block;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      mix-blend-mode: multiply;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 22px;
+      align-items: center;
+    }
+
+    nav ul li a {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #0f172a;
+      transition: color 0.3s;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    nav ul li a:hover {
+      color: var(--primary);
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.75rem;
+      background: none;
+      border: none;
+      color: #0f172a;
+      cursor: pointer;
+      padding: 4px 8px;
+      z-index: 2;
+    }
+
+    .mobile-quickbar {
+      display: none;
+    }
+
+    /* ================= BOTÕES (iguais ao site) ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: #052e16;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(0, 195, 255, 0.1);
+    }
+
+    .btn-instagram {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: #ffffff;
+    }
+
+    .btn-instagram:hover {
+      opacity: 0.92;
+      transform: translateY(-2px);
+    }
+
+    .btn-facebook {
+      background-color: #1877f2;
+      color: #ffffff;
+    }
+
+    .btn-facebook:hover {
+      background-color: #145dbf;
+      transform: translateY(-2px);
+    }
+
+    /* ================= TOPO DO CATÁLOGO ================= */
+    .catalog-hero {
+      padding: 168px 0 56px;
+      background: radial-gradient(circle at top right, #0c2b59 0%, var(--bg-dark) 65%);
+      border-bottom: 1px solid var(--border-glass);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(0, 195, 255, 0.12);
+      color: var(--accent);
+      border: 1px solid var(--border-glass);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .catalog-hero h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .catalog-hero h1 span {
+      color: var(--accent);
+    }
+
+    .catalog-hero .slogan {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+    }
+
+    .catalog-hero p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* ================= SERVIÇOS ================= */
+    .section-light {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      padding: 64px 0 120px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+
+    .section-header h2 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: #475569;
+    }
+
+    .group-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 36px 0 6px;
+    }
+
+    .group-title:first-of-type {
+      margin-top: 0;
+    }
+
+    .group-subtitle {
+      color: #475569;
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      padding: 26px 24px;
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+      border: 2px solid #e2e8f0;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      width: 100%;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .service-card.selected {
+      border-color: var(--primary);
+      box-shadow: 0 10px 26px rgba(0, 102, 204, 0.22);
+    }
+
+    .service-card:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .service-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(0, 102, 204, 0.1);
+      color: var(--primary);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      flex-shrink: 0;
+    }
+
+    .selected-tag {
+      display: none;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 50px;
+      white-space: nowrap;
+    }
+
+    .service-card.selected .selected-tag {
+      display: inline-block;
+    }
+
+    .service-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+
+    .service-card ul {
+      list-style: none;
+      font-size: 0.92rem;
+      color: #475569;
+    }
+
+    .service-card ul li {
+      padding: 3px 0 3px 24px;
+      position: relative;
+    }
+
+    .service-card ul li::before {
+      content: "✓";
+      position: absolute;
+      left: 2px;
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .service-card ul li.not-included::before {
+      content: "×";
+      color: #94a3b8;
+    }
+
+    .service-card p {
+      font-size: 0.92rem;
+      color: #475569;
+    }
+
+    /* Quantidade de equipamentos */
+    .qty-control {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .service-card.selected .qty-control {
+      display: flex;
+    }
+
+    .qty-label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .qty-buttons {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .qty-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2px solid var(--primary);
+      background: #ffffff;
+      color: var(--primary);
+      font-size: 1.3rem;
+      font-weight: 800;
+      line-height: 1;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qty-btn:hover:not(:disabled) {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .qty-btn:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+
+    .qty-value {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #0f172a;
+      min-width: 28px;
+      text-align: center;
+    }
+
+    /* ================= COMO FUNCIONA ================= */
+    .section-dark {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding: 70px 0 130px;
+    }
+
+    .section-dark .section-header p {
+      color: var(--text-muted);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
+      padding: 26px 24px;
+    }
+
+    .step-number {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .step-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .info-box {
+      margin-top: 36px;
+      background: rgba(0, 102, 204, 0.1);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
+      padding: 24px;
+      font-size: 0.95rem;
+      color: #cbd5e1;
+    }
+
+    .info-box strong {
+      color: var(--accent);
+    }
+
+    .info-box p + p {
+      margin-top: 10px;
+    }
+
+    /* ================= BARRA FIXA DE ORÇAMENTO ================= */
+    .quote-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1001;
+      background: #ffffff;
+      border-top: 2px solid #e2e8f0;
+      box-shadow: 0 -6px 24px rgba(4, 13, 26, 0.18);
+      padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
+    }
+
+    .quote-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .quote-summary {
+      color: #0f172a;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .quote-summary small {
+      display: block;
+      color: #475569;
+      font-weight: 500;
+      font-size: 0.82rem;
+    }
+
+    .btn-quote {
+      background-color: var(--whatsapp);
+      color: #052e16;
+      padding: 14px 26px;
+      font-size: 1rem;
+      font-weight: 800;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    .btn-quote:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-2px);
+    }
+
+    /* ================= FOOTER (igual ao site) ================= */
+    footer {
+      background: #020811;
+      text-align: center;
+      padding: 32px 0 120px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-social {
+      margin-bottom: 20px;
+    }
+
+    .footer-social h3 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .social-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    footer a {
+      color: var(--text-muted);
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    /* ================= MODAL DE E-MAIL (igual ao site) ================= */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 8, 17, 0.84);
+      backdrop-filter: blur(4px);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 16px;
+      width: 100%;
+      max-width: 480px;
+      padding: 26px 22px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7);
+      position: relative;
+      animation: modalFadeIn 0.2s ease;
+    }
+
+    @keyframes modalFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      color: var(--text-light);
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.6rem;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 6px;
+    }
+
+    .modal-close:hover {
+      color: var(--accent);
+    }
+
+    .modal-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .modal-subtitle strong {
+      color: var(--accent);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+      text-align: left;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.05);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 105px;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .modal-actions .btn {
+      flex: 1;
+      min-width: 160px;
+    }
+
+    /* ================= RESPONSIVO MOBILE ================= */
+    @media (max-width: 1024px) {
+      .catalog-hero {
+        padding: 205px 0 48px;
+      }
+
+      .catalog-hero h1 {
+        font-size: 1.95rem;
+      }
+
+      .nav-wrapper {
+        justify-content: center;
+        min-height: 82px;
+      }
+
+      .brand {
+        width: 100%;
+        padding-right: 40px;
+      }
+
+      .brand-logo {
+        height: 76px;
+        max-width: 100%;
+        margin: 0 auto;
+      }
+
+      .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        padding: 18px 20px;
+        border-bottom: 2px solid #e2e8f0;
+        box-shadow: 0 10px 24px rgba(4, 13, 26, 0.14);
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .mobile-quickbar {
+        display: flex;
+        gap: 8px;
+        justify-content: center;
+        padding: 2px 12px 12px;
+      }
+
+      .mobile-quickbar a {
+        background: var(--primary);
+        border: 1px solid var(--primary);
+        color: #ffffff;
+        font-size: 0.88rem;
+        font-weight: 700;
+        padding: 7px 14px;
+        border-radius: 50px;
+        white-space: nowrap;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .quote-bar-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+
+      .quote-summary {
+        text-align: center;
+      }
+
+      .btn-quote {
+        width: 100%;
+        padding: 15px 20px;
+      }
+
+      .section-light {
+        padding-bottom: 150px;
+      }
+
+      .section-dark {
+        padding-bottom: 160px;
+      }
+
+      footer {
+        padding-bottom: 170px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <img src="logo-header.jpg" alt="Helptec Informática - Assistência Técnica" class="brand-logo" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">☰</button>
+
+      <nav>
+        <ul id="navMenu">
+          <li><a href="index.html#inicio">Início</a></li>
+          <li><a href="index.html#servicos">Serviços</a></li>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a href="index.html#espaco">Espaço</a></li>
+          <li><a href="index.html#planos">Planos</a></li>
+          <li><a href="DuvidasFrequentes.html">Dúvidas</a></li>
+          <li><a href="suporte.html">Suporte</a></li>
+          <li><a href="#contato" id="openContactModal" class="open-contact-modal">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+      <div class="mobile-quickbar">
+        <a href="DuvidasFrequentes.html">Dúvidas</a>
+        <a href="suporte.html">Suporte</a>
+        <a href="#contato" class="quick-cta open-contact-modal">Contato</a>
+      </div>
+  </header>
+
+  <!-- TOPO DO CATÁLOGO -->
+  <section class="catalog-hero">
+    <div class="container">
+      <span class="badge">Assistência Técnica em Três Corações - MG</span>
+      <h1>Catálogo de <span>Serviços</span></h1>
+      <p class="slogan">Cuidado e qualidade é aqui</p>
+      <p>
+        Selecione os serviços que você precisa, informe a quantidade de equipamentos
+        e solicite seu orçamento pelo WhatsApp. Atendimento com horário agendado,
+        na loja ou remoto, e orçamento aprovado antes do serviço, sem surpresa.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section-light">
+    <div class="container">
+
+      <div class="section-header">
+        <h2>Escolha os serviços</h2>
+        <p>Toque em um serviço para selecionar. Depois, toque em “Solicitar Orçamento” para enviar sua lista pelo WhatsApp.</p>
+      </div>
+
+      <h3 class="group-title">Formatação</h3>
+      <p class="group-subtitle">Escolha o plano ideal para o seu equipamento.</p>
+
+      <div class="services-grid">
+
+        <article class="service-card" data-service="Formatação Básica" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">💻</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Formatação Básica</h3>
+          <ul>
+            <li>Sistema Operacional Windows ou Linux</li>
+            <li>Drivers atualizados</li>
+            <li class="not-included">Backup não incluso</li>
+          </ul>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Formatação Essencial" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">⚙️</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Formatação Essencial</h3>
+          <ul>
+            <li>Sistema Operacional Windows ou Linux</li>
+            <li>Drivers atualizados</li>
+            <li>Pacote Office</li>
+            <li>Backup até 100 GB</li>
+          </ul>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Formatação Premium" data-group="formatacao" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">🚀</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Formatação Premium</h3>
+          <ul>
+            <li>Sistema Operacional Windows ou Linux</li>
+            <li>Drivers atualizados</li>
+            <li>Pacote Office</li>
+            <li>Backup até 200 GB</li>
+            <li>Limpeza interna</li>
+          </ul>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <h3 class="group-title">Outros serviços</h3>
+      <p class="group-subtitle">Você pode selecionar mais de um serviço.</p>
+
+      <div class="services-grid">
+
+        <article class="service-card" data-service="Troca e instalação de peças" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">🔧</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Troca e instalação de peças</h3>
+          <ul>
+            <li>SSD (upgrade de HD para SSD)</li>
+            <li>Teclado de notebook</li>
+            <li>Tela de notebook</li>
+            <li>Memória RAM</li>
+            <li>Outras peças</li>
+          </ul>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Manutenção preventiva e corretiva" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">🛠️</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Manutenção preventiva e corretiva</h3>
+          <p>Cuidado completo com o seu computador ou notebook para evitar problemas e corrigir falhas, com diagnóstico transparente.</p>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Acesso remoto" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">🖥️</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Acesso remoto</h3>
+          <ul>
+            <li>Instalação de programas</li>
+            <li>Otimização</li>
+            <li>Consultoria</li>
+          </ul>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Roteadores Wi-Fi" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">📶</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Roteadores Wi-Fi</h3>
+          <ul>
+            <li>Troca de senha</li>
+            <li>Troca de nome da rede</li>
+            <li>Instalação de repetidor</li>
+          </ul>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Laudo técnico" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">📋</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Laudo técnico</h3>
+          <ul>
+            <li>Saúde do HD/SSD</li>
+            <li>Relatório do sistema</li>
+            <li>Avaliação para upgrades</li>
+          </ul>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="Suporte de TI para empresas" tabindex="0" role="button" aria-pressed="false">
+          <div class="service-top">
+            <div class="service-icon">🏢</div>
+            <span class="selected-tag">Selecionado</span>
+          </div>
+          <h3>Suporte de TI para empresas</h3>
+          <p>Suporte técnico para a sua empresa não parar: manutenção, configuração e acompanhamento dos equipamentos.</p>
+          <div class="qty-control">
+            <span class="qty-label">Equipamentos</span>
+            <div class="qty-buttons">
+              <button type="button" class="qty-btn qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+              <span class="qty-value">1</span>
+              <button type="button" class="qty-btn qty-plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section-dark">
+    <div class="container">
+
+      <div class="section-header">
+        <h2>Como funciona</h2>
+        <p>Transparência em cada etapa, do orçamento à entrega do equipamento.</p>
+      </div>
+
+      <div class="steps-grid">
+
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Horário agendado</h3>
+          <p>O atendimento é com horário agendado, na loja ou remoto, de segunda a sexta, das 09:00 às 14:00.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Orçamento aprovado antes</h3>
+          <p>Você aprova o orçamento antes do serviço, sem surpresa. Nada é feito sem a sua autorização.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Troca de peças em vídeo</h3>
+          <p>A troca de peças é mostrada em vídeo, para você acompanhar o que foi feito no seu equipamento.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3>Limpeza externa de brinde</h3>
+          <p>A limpeza externa é um brinde. A limpeza interna acompanha a Formatação Premium.</p>
+        </div>
+
+      </div>
+
+      <div class="info-box">
+        <p>
+          <strong>Peças:</strong> você pode comprar a peça e a Helptec faz somente a instalação,
+          ou a Helptec encomenda a peça para você, com o pagamento total da peça adiantado, antes do pedido.
+        </p>
+        <p>
+          <strong>Endereço:</strong> Rua Francisco Lisboa, 01, Sala 301, Centro, Três Corações - MG.
+          Atendimento de segunda a sexta, das 09:00 às 14:00, com horário agendado.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-social">
+        <h3>Redes Sociais</h3>
+
+        <div class="social-buttons">
+
+          <a
+            href="https://www.instagram.com/Helptec_informatica"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-instagram"
+            aria-label="Instagram Helptec Informática"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+          </a>
+
+          <a
+            href="https://www.facebook.com/helptecservice"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-facebook"
+            aria-label="Facebook Helptec"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.7v3.2h2.8V22h3z"/>
+            </svg>
+            <span>Facebook</span>
+          </a>
+
+        </div>
+      </div>
+
+      <p>© 2026 Helptec Informática – Cândido Rodnei Alem. Todos os direitos reservados.</p>
+
+      <p style="margin-top: 4px;">
+        Rua Francisco Lisboa, 01, Sala 301 – Centro, Três Corações - MG | Atendimento mediante agendamento.
+      </p>
+
+      <p style="margin-top: 4px;">
+        <a href="https://www.helptecinformatica.com.br/" target="_blank" rel="noopener noreferrer">
+          www.helptecinformatica.com.br
+        </a>
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- BARRA FIXA DE ORÇAMENTO -->
+  <div class="quote-bar">
+    <div class="container quote-bar-inner">
+      <div class="quote-summary" id="quoteSummary">
+        Nenhum serviço selecionado
+        <small>Selecione os serviços acima para solicitar o orçamento.</small>
+      </div>
+      <a
+        id="quoteButton"
+        href="https://wa.me/5535992068731?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20na%20Helptec%20Inform%C3%A1tica."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-quote"
+      >Solicitar Orçamento</a>
+    </div>
+  </div>
+
+  <!-- MODAL DE CONTATO POR E-MAIL -->
+  <div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="contactModalTitle">Contato por E-mail</h3>
+        <button type="button" class="modal-close" id="closeContactModal" aria-label="Fechar">×</button>
+      </div>
+
+      <p class="modal-subtitle">
+        Preencha os campos e envie para <strong>suporte@helptecinformatica.com.br</strong>.
+      </p>
+
+      <form id="emailContactForm">
+        <div class="form-group">
+          <label for="senderName">Seu nome</label>
+          <input type="text" id="senderName" name="senderName" required autocomplete="name" />
+        </div>
+
+        <div class="form-group">
+          <label for="emailSubject">Assunto</label>
+          <input type="text" id="emailSubject" name="emailSubject" required />
+        </div>
+
+        <div class="form-group">
+          <label for="emailMessage">Mensagem</label>
+          <textarea id="emailMessage" name="emailMessage" required></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-whatsapp">Enviar E-mail</button>
+          <button type="button" class="btn btn-outline" id="copyEmailBtn">Copiar E-mail</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script>
+    // Menu mobile
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    document.querySelectorAll('#navMenu a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+
+    // Modal de Contato por E-mail (mesmo comportamento do site)
+    const contactModal = document.getElementById('contactModal');
+    const closeContactModal = document.getElementById('closeContactModal');
+    const emailContactForm = document.getElementById('emailContactForm');
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+
+    document.querySelectorAll('.open-contact-modal').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        contactModal.classList.add('active');
+      });
+    });
+
+    closeContactModal.addEventListener('click', () => {
+      contactModal.classList.remove('active');
+    });
+
+    contactModal.addEventListener('click', (e) => {
+      if (e.target === contactModal) {
+        contactModal.classList.remove('active');
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && contactModal.classList.contains('active')) {
+        contactModal.classList.remove('active');
+      }
+    });
+
+    emailContactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('senderName').value.trim();
+      const subject = document.getElementById('emailSubject').value.trim();
+      const message = document.getElementById('emailMessage').value.trim();
+
+      const fullSubject = encodeURIComponent(`[Site Helptec] ${subject} - ${name}`);
+      const fullBody = encodeURIComponent(`Nome: ${name}\n\nMensagem:\n${message}`);
+
+      window.location.href = `mailto:suporte@helptecinformatica.com.br?subject=${fullSubject}&body=${fullBody}`;
+
+      contactModal.classList.remove('active');
+    });
+
+    copyEmailBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('suporte@helptecinformatica.com.br').then(() => {
+        const originalText = copyEmailBtn.textContent;
+
+        copyEmailBtn.textContent = '✓ E-mail Copiado!';
+
+        setTimeout(() => {
+          copyEmailBtn.textContent = originalText;
+        }, 2200);
+      }).catch(() => {
+        alert('Não foi possível copiar automaticamente. E-mail: suporte@helptecinformatica.com.br');
+      });
+    });
+
+    // ===== Catálogo: seleção de serviços e quantidade =====
+    const WHATSAPP_NUMBER = '5535992068731';
+    const cards = Array.from(document.querySelectorAll('.service-card'));
+    const quoteSummary = document.getElementById('quoteSummary');
+    const quoteButton = document.getElementById('quoteButton');
+
+    function getQty(card) {
+      return parseInt(card.querySelector('.qty-value').textContent, 10) || 1;
+    }
+
+    function setQty(card, qty) {
+      const value = Math.max(1, qty);
+      card.querySelector('.qty-value').textContent = value;
+      card.querySelector('.qty-minus').disabled = value <= 1;
+    }
+
+    function updateQuote() {
+      const selected = cards.filter(card => card.classList.contains('selected'));
+      const totalEquipments = selected.reduce((sum, card) => sum + getQty(card), 0);
+
+      if (selected.length === 0) {
+        quoteSummary.innerHTML = 'Nenhum serviço selecionado' +
+          '<small>Selecione os serviços acima para solicitar o orçamento.</small>';
+        quoteButton.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
+          encodeURIComponent('Olá! Gostaria de solicitar um orçamento na Helptec Informática.');
+        return;
+      }
+
+      const servicesLabel = selected.length === 1 ? '1 serviço selecionado' : selected.length + ' serviços selecionados';
+      const equipmentsLabel = totalEquipments === 1 ? '1 equipamento' : totalEquipments + ' equipamentos';
+      quoteSummary.innerHTML = servicesLabel + ' · ' + equipmentsLabel +
+        '<small>Toque em Solicitar Orçamento para enviar pelo WhatsApp.</small>';
+
+      const lines = selected.map(card => {
+        const qty = getQty(card);
+        const qtyLabel = qty === 1 ? '1 equipamento' : qty + ' equipamentos';
+        return '• ' + card.dataset.service + ' — ' + qtyLabel;
+      });
+
+      const message = 'Olá! Gostaria de solicitar um orçamento na Helptec Informática.\n\n' +
+        'Serviços selecionados no catálogo:\n' +
+        lines.join('\n') +
+        '\n\nAguardo o orçamento e as orientações para agendar. Obrigado!';
+
+      quoteButton.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
+    }
+
+    function toggleCard(card) {
+      const willSelect = !card.classList.contains('selected');
+
+      // Formatação: somente um plano selecionado por vez
+      if (willSelect && card.dataset.group) {
+        cards
+          .filter(other => other !== card && other.dataset.group === card.dataset.group)
+          .forEach(other => {
+            other.classList.remove('selected');
+            other.setAttribute('aria-pressed', 'false');
+            setQty(other, 1);
+          });
+      }
+
+      card.classList.toggle('selected', willSelect);
+      card.setAttribute('aria-pressed', willSelect ? 'true' : 'false');
+      if (!willSelect) {
+        setQty(card, 1);
+      }
+      updateQuote();
+    }
+
+    cards.forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('.qty-btn')) return;
+        toggleCard(card);
+      });
+
+      card.addEventListener('keydown', (e) => {
+        if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('.qty-btn')) {
+          e.preventDefault();
+          toggleCard(card);
+        }
+      });
+
+      card.querySelector('.qty-plus').addEventListener('click', (e) => {
+        e.stopPropagation();
+        setQty(card, getQty(card) + 1);
+        updateQuote();
+      });
+
+      card.querySelector('.qty-minus').addEventListener('click', (e) => {
+        e.stopPropagation();
+        setQty(card, getQty(card) - 1);
+        updateQuote();
+      });
+    });
+
+    updateQuote();
+  </script>
+
+  <!-- Cloudflare Web Analytics -->
+  <script
+    type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "ae842347169848fca536e2973deab28f"}'>
+  </script>
+  <!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
